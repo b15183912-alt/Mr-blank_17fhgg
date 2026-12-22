@@ -1,14 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
-import Button from '../components/Button'
 import ClickCount from '../components/ClickCount'
 import styles from '../styles/home.module.css'
-
-function throwError() {
-  console.log(
-    // The function body() is not defined
-    document.body()
-  )
-}
 
 function Home() {
   const [count, setCount] = useState(0)
@@ -47,23 +39,6 @@ function Home() {
         <p>Component with state.</p>
         <ClickCount />
       </div>
-      <hr className={styles.hr} />
-      <div>
-        <p>
-          The button below will throw 2 errors. You'll see the error overlay to
-          let you know about the errors but it won't break the page or reset
-          your state.
-        </p>
-        <Button
-          onClick={(e) => {
-            setTimeout(() => document.parentNode(), 0)
-            throwError()
-          }}
-        >
-          Throw an Error
-        </Button>
-      </div>
-      <hr className={styles.hr} />
     </main>
   )
 }
