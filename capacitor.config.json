@@ -1,0 +1,6 @@
+{
+  "appId": "com.mrblank.fastrefresh",
+  "appName": "Fast Refresh Demo",
+  "webDir": "out",
+  "bundledWebRuntime": false
+}

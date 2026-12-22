@@ -3,11 +3,18 @@
   "scripts": {
     "dev": "next",
     "build": "next build",
+    "build:pages": "NEXT_PUBLIC_BASE_PATH=/Mr-blank_17fhgg next build",
+    "android:sync": "npm run build && npx cap sync android",
     "start": "next start"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
     "next": "^16.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1"
   }
 }
